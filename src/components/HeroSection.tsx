@@ -22,7 +22,7 @@ export function HeroSection() {
 
   return (
     <motion.section
-      className="relative min-h-screen flex items-center justify-center px-8 lg:px-32 pt-32"
+      className="relative min-h-screen flex items-center justify-center px-4 md:px-8 lg:px-32 pt-24 md:pt-32"
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       transition={{ duration: 1, delay: 0.5 }}
@@ -35,7 +35,7 @@ export function HeroSection() {
         transition={{ duration: 1, delay: 0.7 }}
       >
         {/* Main Hero Card */}
-        <div className="relative rounded-[40px] overflow-hidden shadow-2xl">
+        <div className="relative rounded-[25px] md:rounded-[40px] overflow-hidden shadow-2xl">
           {/* Background Image with Ken Burns Effect */}
           <motion.div
             className="absolute inset-0"
@@ -55,7 +55,7 @@ export function HeroSection() {
           <div className="absolute inset-0 bg-gradient-to-t from-[rgba(10,31,68,0.95)] via-[rgba(10,31,68,0.6)] to-transparent" />
 
           {/* Content */}
-          <div className="relative z-10 px-12 py-40">
+          <div className="relative z-10 px-6 md:px-12 py-20 md:py-40">
             {/* Typing Animation */}
             <motion.div
               className="mb-12"
@@ -63,16 +63,16 @@ export function HeroSection() {
               animate={{ y: 0, opacity: 1 }}
               transition={{ delay: 1, duration: 0.8 }}
             >
-              <h1 className="text-6xl lg:text-8xl font-bold text-[#FFD700] mb-4">
+              <h1 className="text-3xl md:text-6xl lg:text-8xl font-bold text-[#FFD700] mb-4">
                 {typedText}
                 <motion.span
                   animate={{ opacity: [1, 0, 1] }}
                   transition={{ duration: 0.8, repeat: Infinity }}
-                  className="inline-block w-1 h-20 bg-[#FFD700] ml-2"
+                  className="inline-block w-0.5 md:w-1 h-10 md:h-20 bg-[#FFD700] ml-2"
                 />
               </h1>
               <motion.p
-                className="text-white text-2xl"
+                className="text-white text-base md:text-2xl"
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 transition={{ delay: 2.5 }}
@@ -83,13 +83,13 @@ export function HeroSection() {
 
             {/* CTA Buttons */}
             <motion.div
-              className="flex flex-wrap gap-6"
+              className="flex flex-wrap gap-4 md:gap-6"
               initial={{ y: 50, opacity: 0 }}
               animate={{ y: 0, opacity: 1 }}
               transition={{ delay: 2.7 }}
             >
               <motion.button
-                className="relative px-8 py-4 bg-[#0066CC] text-white rounded-full font-semibold overflow-hidden group"
+                className="relative px-6 md:px-8 py-3 md:py-4 bg-[#0066CC] text-white rounded-full font-semibold overflow-hidden group text-sm md:text-base"
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
               >
@@ -116,7 +116,7 @@ export function HeroSection() {
               </motion.button>
 
               <motion.button
-                className="relative px-8 py-4 border-2 border-white text-white rounded-full font-semibold backdrop-blur-sm overflow-hidden group"
+                className="relative px-6 md:px-8 py-3 md:py-4 border-2 border-white text-white rounded-full font-semibold backdrop-blur-sm overflow-hidden group text-sm md:text-base"
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
               >
@@ -155,7 +155,7 @@ export function HeroSection() {
 
       {/* Scroll Indicator */}
       <motion.div
-        className="absolute bottom-12 left-1/2 -translate-x-1/2"
+        className="absolute bottom-8 md:bottom-12 left-1/2 -translate-x-1/2"
         animate={{ y: [0, 10, 0] }}
         transition={{ duration: 1.5, repeat: Infinity }}
       >

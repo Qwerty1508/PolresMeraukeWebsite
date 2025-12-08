@@ -38,15 +38,15 @@ export default function App() {
 
   if (isLoading) {
     return (
-      <div className="fixed inset-0 bg-[#0A1F44] flex items-center justify-center z-50">
+      <div className="fixed inset-0 bg-[#0A1F44] flex items-center justify-center z-50 p-4">
         <motion.div
-          className="relative"
+          className="relative text-center"
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
         >
           {/* Siren Light Effect */}
           <motion.div
-            className="absolute -top-8 left-1/2 -translate-x-1/2 w-32 h-1"
+            className="absolute -top-8 left-1/2 -translate-x-1/2 w-24 md:w-32 h-1"
             animate={{
               background: [
                 'linear-gradient(90deg, #DC143C 0%, #0066CC 50%, #DC143C 100%)',
@@ -58,7 +58,7 @@ export default function App() {
           />
           
           <motion.div
-            className="text-[#FFD700] text-6xl"
+            className="text-[#FFD700] text-3xl md:text-6xl font-bold px-4"
             animate={{
               scale: [1, 1.1, 1],
               opacity: [0.5, 1, 0.5],
@@ -87,7 +87,7 @@ export default function App() {
       
       {/* Main Berita Terbaru */}
       <motion.section
-        className="relative px-8 lg:px-32 pt-20"
+        className="relative px-4 md:px-8 lg:px-32 pt-20"
         initial={{ opacity: 0 }}
         whileInView={{ opacity: 1 }}
         viewport={{ once: true, amount: 0.3 }}
@@ -105,11 +105,11 @@ export default function App() {
             animate={{ height: [0, 32] }}
             transition={{ duration: 0.5 }}
           />
-          <h2 className="text-white text-3xl font-semibold">Berita Tebaru</h2>
+          <h2 className="text-white text-2xl md:text-3xl font-semibold">Berita Tebaru</h2>
         </motion.div>
 
         <motion.div
-          className="relative bg-white rounded-[30px] overflow-hidden cursor-pointer group"
+          className="relative bg-white rounded-[20px] md:rounded-[30px] overflow-hidden cursor-pointer group"
           initial={{ y: 50, opacity: 0 }}
           whileInView={{ y: 0, opacity: 1 }}
           viewport={{ once: true }}
@@ -122,7 +122,7 @@ export default function App() {
             style={{ backdropFilter: 'blur(10px)' }}
           />
           
-          <div className="relative h-[781px]">
+          <div className="relative h-[400px] md:h-[600px] lg:h-[781px]">
             <motion.img
               src={imgImage3}
               alt="Berita Utama"
@@ -131,9 +131,9 @@ export default function App() {
               transition={{ duration: 5, ease: "linear" }}
             />
             
-            <div className="absolute inset-0 p-12 flex flex-col justify-end z-20">
+            <div className="absolute inset-0 p-6 md:p-12 flex flex-col justify-end z-20">
               <motion.h3
-                className="text-white text-3xl font-bold mb-4 drop-shadow-lg"
+                className="text-white text-xl md:text-3xl font-bold mb-4 drop-shadow-lg"
                 initial={{ y: 20, opacity: 0 }}
                 whileInView={{ y: 0, opacity: 1 }}
                 viewport={{ once: true }}
@@ -142,7 +142,7 @@ export default function App() {
                 Polres Merauke Gelar Operasi Zebra 2025, Fokus Pada Keselamatan Berkendara.
               </motion.h3>
               <motion.p
-                className="text-white text-lg drop-shadow-lg"
+                className="text-white text-base md:text-lg drop-shadow-lg"
                 initial={{ y: 20, opacity: 0 }}
                 whileInView={{ y: 0, opacity: 1 }}
                 viewport={{ once: true }}

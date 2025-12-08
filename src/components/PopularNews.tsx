@@ -35,7 +35,7 @@ const newsItems = [
 
 export function PopularNews({ images }: PopularNewsProps) {
   return (
-    <section className="relative px-8 lg:px-32 py-20">
+    <section className="relative px-4 md:px-8 lg:px-32 py-20">
       {/* Section Header */}
       <motion.div
         className="flex items-center gap-4 mb-8"
@@ -51,12 +51,12 @@ export function PopularNews({ images }: PopularNewsProps) {
           viewport={{ once: true }}
           transition={{ duration: 0.5, delay: 0.2 }}
         />
-        <h2 className="text-white text-3xl font-semibold">Berita Popular</h2>
+        <h2 className="text-white text-2xl md:text-3xl font-semibold">Berita Popular</h2>
       </motion.div>
 
       {/* News Grid */}
-      <div className="bg-[#1e1e1e] rounded-[30px] overflow-hidden p-8">
-        <div className="grid lg:grid-cols-2 gap-8">
+      <div className="bg-[#1e1e1e] rounded-[20px] md:rounded-[30px] overflow-hidden p-4 md:p-8">
+        <div className="grid md:grid-cols-2 gap-4 md:gap-8">
           {/* Main Featured News */}
           <motion.div
             className="lg:row-span-2"

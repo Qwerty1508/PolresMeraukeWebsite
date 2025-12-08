@@ -30,7 +30,7 @@ export function ServicesSection() {
   const [hoveredIndex, setHoveredIndex] = useState<number | null>(null);
 
   return (
-    <section className="relative px-8 lg:px-32 py-20">
+    <section className="relative px-4 md:px-8 lg:px-32 py-20">
       {/* Section Header */}
       <motion.div
         className="text-center mb-12"
@@ -40,7 +40,7 @@ export function ServicesSection() {
         transition={{ duration: 0.6 }}
       >
         <motion.h2
-          className="text-white text-4xl font-bold mb-4"
+          className="text-white text-3xl md:text-4xl font-bold mb-4"
           initial={{ y: 20, opacity: 0 }}
           whileInView={{ y: 0, opacity: 1 }}
           viewport={{ once: true }}
@@ -49,7 +49,7 @@ export function ServicesSection() {
           Layanan Publik
         </motion.h2>
         <motion.p
-          className="text-gray-400 text-lg"
+          className="text-gray-400 text-base md:text-lg px-4"
           initial={{ y: 20, opacity: 0 }}
           whileInView={{ y: 0, opacity: 1 }}
           viewport={{ once: true }}

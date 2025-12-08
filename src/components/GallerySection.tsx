@@ -26,7 +26,7 @@ export function GallerySection({ images }: GallerySectionProps) {
   ];
 
   return (
-    <section className="relative px-8 lg:px-32 py-20">
+    <section className="relative px-4 md:px-8 lg:px-32 py-20">
       {/* Section Header */}
       <motion.div
         className="flex items-center gap-4 mb-8"
@@ -42,12 +42,12 @@ export function GallerySection({ images }: GallerySectionProps) {
           viewport={{ once: true }}
           transition={{ duration: 0.5, delay: 0.2 }}
         />
-        <h2 className="text-white text-4xl font-semibold">Galeri Kegiatan</h2>
+        <h2 className="text-white text-2xl md:text-4xl font-semibold">Galeri Kegiatan</h2>
       </motion.div>
 
       {/* Tabs */}
       <motion.div
-        className="flex gap-4 mb-8 overflow-x-auto"
+        className="flex gap-3 md:gap-4 mb-8 overflow-x-auto pb-2"
         initial={{ y: 20, opacity: 0 }}
         whileInView={{ y: 0, opacity: 1 }}
         viewport={{ once: true }}
@@ -56,7 +56,7 @@ export function GallerySection({ images }: GallerySectionProps) {
         {tabs.map((tab, index) => (
           <motion.button
             key={tab}
-            className={`relative px-6 py-3 rounded-full font-semibold whitespace-nowrap transition-colors ${
+            className={`relative px-4 md:px-6 py-2 md:py-3 rounded-full font-semibold whitespace-nowrap transition-colors text-sm md:text-base ${
               activeTab === index
                 ? 'text-[#0A1F44]'
                 : 'text-white'

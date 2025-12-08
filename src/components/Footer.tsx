@@ -46,7 +46,7 @@ function PoliceRadioVisualizer() {
 
 export function Footer() {
   return (
-    <footer className="relative px-8 lg:px-32 py-16 mt-20">
+    <footer className="relative px-4 md:px-8 lg:px-32 py-16 mt-20">
       {/* Top Border with Animation */}
       <motion.div
         className="absolute top-0 left-0 right-0 h-px"
@@ -59,7 +59,7 @@ export function Footer() {
         }}
       />
 
-      <div className="relative border border-white/20 rounded-3xl p-12">
+      <div className="relative border border-white/20 rounded-3xl p-6 md:p-12">
         {/* Glassmorphism Background */}
         <div 
           className="absolute inset-0 rounded-3xl"
@@ -69,7 +69,7 @@ export function Footer() {
           }}
         />
 
-        <div className="relative z-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+        <div className="relative z-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 md:gap-12">
           {/* Column 1: About */}
           <motion.div
             initial={{ y: 50, opacity: 0 }}

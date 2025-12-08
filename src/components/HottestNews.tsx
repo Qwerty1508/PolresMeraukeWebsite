@@ -29,10 +29,10 @@ const newsItems = [
 
 export function HottestNews({ images }: HottestNewsProps) {
   return (
-    <section className="relative px-8 lg:px-32 py-20">
+    <section className="relative px-4 md:px-8 lg:px-32 py-20">
       {/* Section Header with Badge */}
       <motion.div
-        className="flex items-center gap-4 mb-8"
+        className="flex items-center gap-4 mb-8 flex-wrap"
         initial={{ x: -50, opacity: 0 }}
         whileInView={{ x: 0, opacity: 1 }}
         viewport={{ once: true, amount: 0.5 }}
@@ -45,7 +45,7 @@ export function HottestNews({ images }: HottestNewsProps) {
           viewport={{ once: true }}
           transition={{ duration: 0.5, delay: 0.2 }}
         />
-        <h2 className="text-white text-3xl font-semibold">Berita Terhangat</h2>
+        <h2 className="text-white text-2xl md:text-3xl font-semibold">Berita Terhangat</h2>
         
         {/* Trending Badge with Pulse */}
         <motion.div
@@ -88,13 +88,13 @@ export function HottestNews({ images }: HottestNewsProps) {
               transition={{ duration: 0.6, delay: index * 0.15 }}
             >
               <motion.div
-                className="relative flex gap-6 cursor-pointer group"
+                className="relative flex flex-col md:flex-row gap-4 md:gap-6 cursor-pointer group"
                 whileHover={{ y: -4 }}
                 transition={{ duration: 0.3 }}
               >
                 {/* Image with 3D Tilt Effect */}
                 <motion.div
-                  className="relative w-[436px] h-[282px] rounded-xl overflow-hidden flex-shrink-0"
+                  className="relative w-full md:w-[436px] h-[200px] md:h-[282px] rounded-xl overflow-hidden flex-shrink-0"
                   whileHover={{
                     rotateY: 5,
                     rotateX: -5,
@@ -129,7 +129,7 @@ export function HottestNews({ images }: HottestNewsProps) {
                 {/* Content */}
                 <div className="flex-1 flex flex-col justify-center gap-4">
                   <motion.h3
-                    className="text-white text-3xl font-medium leading-tight group-hover:text-[#FFD700] transition-colors"
+                    className="text-white text-xl md:text-3xl font-medium leading-tight group-hover:text-[#FFD700] transition-colors"
                     initial={{ x: 20, opacity: 0 }}
                     whileInView={{ x: 0, opacity: 1 }}
                     viewport={{ once: true }}
@@ -139,7 +139,7 @@ export function HottestNews({ images }: HottestNewsProps) {
                   </motion.h3>
 
                   <motion.div
-                    className="flex items-center gap-3"
+                    className="flex items-center gap-3 flex-wrap"
                     initial={{ x: 20, opacity: 0 }}
                     whileInView={{ x: 0, opacity: 1 }}
                     viewport={{ once: true }}
